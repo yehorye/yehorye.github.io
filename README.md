@@ -1,28 +1,28 @@
 # yehorye
 
-Браузерная 3D-игра: шашки от первого лица.
+A first-person driving game that runs in the browser.
 
-**Играть:** https://yehorye.github.io (на компьютере, нужен интернет)
+**Play:** https://yehorye.github.io (on a computer, needs internet)
 
-- **Карты:** Киев, Карпаты, Одесса, Токио, Испания
-- **Режимы:** катаюсь, гонка один на один, погоня (на украинских картах)
-- **Машины:** «Гром V8» (625 л.с.), «Шершень RS» (810 л.с.), «Разряд EV» (1200 л.с.)
-- **Время:** ночь, рассвет, день, закат или само
+- **Modes:** Freeride, Racing, Chase
+- **Maps:** Kyiv, the Carpathians, Odesa
+- **Cars:** Grom V8 (625 hp), Shershen RS (810 hp), Rozryad EV (1200 hp)
+- **Time:** night, dawn, midday, sunset, or a full cycle
 
-| Клавиша | Что делает |
+| Key | Action |
 |---|---|
-| W / S, A / D | газ и тормоз, руль |
-| Пробел | ручник |
-| Y | гонка, ещё раз Y отменяет |
-| P | погоня, ещё раз P отменяет |
-| T | сигнал |
-| R | моргнуть дальним: уступят, а гонщик с красным ромбом примет вызов |
-| M, − и + | радио и его громкость |
-| Колесо мыши | обзор |
-| Q / E | смотреть вбок |
-| F | выровняться |
-| G, B, N, Esc | руки, брелок, весь звук, меню |
+| W / S, A / D | throttle and brake, steering |
+| Space | handbrake |
+| Y | start or cancel a race |
+| P | start or cancel a chase |
+| T | horn |
+| R | flash high beams: cars move over, a rival with a red diamond accepts a race |
+| M, − and + | radio and its volume |
+| Mouse wheel | field of view |
+| Q / E | look left and right |
+| F | straighten up |
+| G, B, N, Esc | hands, keychain, all sound, menu |
 
-В игре есть маты, выключаются в настройках.
+The game contains swearing. You can turn it off in Settings.
 
-Шрифт заголовков: Unbounded, лицензия SIL Open Font License 1.1.
+Headline font: Unbounded, SIL Open Font License 1.1.
