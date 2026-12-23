@@ -18,6 +18,7 @@ A first-person driving game that runs in the browser.
 | Y | start or cancel a race |
 | P | start or cancel a chase |
 | T | horn |
+| (automatic) | turn signals in the YE5 R90 when you change lanes |
 | R | flash high beams: cars move over, a rival with a red diamond accepts a race |
 | M, − and + | radio and its volume |
 | Mouse wheel | field of view |
