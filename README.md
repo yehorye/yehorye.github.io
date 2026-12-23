@@ -6,7 +6,7 @@ A first-person driving game that runs in the browser.
 
 - **Modes:** Freeride, Racing, Chase
 - **Maps:** Kyiv, the Carpathians, Odesa
-- **Cars:** Grom V8 (625 hp), Shershen RS (810 hp), Rozryad EV (1200 hp)
+- **Cars:** YE5 R90 (625 hp), G9 RS (810 hp), EV7 Ultra (1200 hp)
 - **Time:** night, dawn, midday, sunset, or a full cycle
 
 | Key | Action |
