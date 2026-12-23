@@ -5,7 +5,7 @@ A first-person driving game that runs in the browser.
 **Play:** https://yehorye.github.io (on a computer, needs internet)
 
 - **Mode:** Freeride, with street races you call yourself
-- **City:** Kyiv, with three gas stations you can drive into: fuel, coffee, car wash. You start at one
+- **Routes:** Around Kyiv (endless, with drive-in gas stations) or Khreshchatyk to Vydubychi, 8.7 km of the real road with traffic lights and three stars
 - **Cars:** YE5 R90 (625 hp), G9 RS (810 hp), EV7 Ultra (1200 hp)
 - **Time:** night, dawn, midday, sunset, or a full cycle
 
@@ -28,3 +28,5 @@ A first-person driving game that runs in the browser.
 The game contains swearing. You can turn it off in Settings.
 
 Headline font: Unbounded, SIL Open Font License 1.1.
+
+Real route data: © OpenStreetMap contributors, Overture Maps Foundation, Microsoft ML Buildings (ODbL 1.0). Elevation: SRTM.
