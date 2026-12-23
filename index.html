@@ -1269,7 +1269,7 @@ function updChase(dt){for(let i=traffic.length;i--;){const c=traffic[i];if(c.ex&
  let near=1e9,nr=null,al=0;for(const c of traffic)if(c.pu){const r=relS(c.s,me.s);if(r<-420||r>520){c.pu=0;c.rv=0;c.ex=1;q.stock+=q.esc>.1?0:1;continue}al++;const D=Math.hypot(r,c.d-me.d);if(!(c.cr>0)&&D<near){near=D;nr=c}pursue(c,r,q,dt)}
  q.sp-=dt;if(al<CHN[q.lv-1]&&q.stock>0&&q.sp<0&&q.esc<.45){q.sp=2.6;unit()}
  near0=near;const far=near>170&&q.t>20;q.esc=clamp(q.esc+(far?dt/10:-dt/3),0,1);if(q.esc>=1){chaseEnd(1);return}
- const pin=near<8const pin=near<9.5&&me.v<7;q.bust=clamp(q.bust+(pin?dt/2.4:-dt/1.6),0,1)&me.v<5;q.bust=clamp(q.bust+(pin?dt/(q.t<25?5:3.6):-dt/1.2),0,1);if(q.bust>=1){chaseEnd(-1,nr&&nr.g.n);return}
+ const pin=near<9.5&&me.v<7;q.bust=clamp(q.bust+(pin?dt/2.4:-dt/1.6),0,1);if(q.bust>=1){chaseEnd(-1,nr&&nr.g.n);return}
  sirX=Math.max(0,1-near/110);
  if(snd){if(!snd.sir){const o=ac.createOscillator(),l=ac.createBiquadFilter(),g=ac.createGain(),p=ac.createStereoPanner?ac.createStereoPanner():ac.createGain();o.type='square';l.type='bandpass';l.frequency.value=1150;l.Q.value=.8;g.gain.value=0;o.connect(l);l.connect(g);g.connect(p);p.connect(snd.master);o.start();snd.sir={o,g,p}}const z=snd.sir,n=ac.currentTime,w=(tNow*.36)%1;z.o.frequency.setTargetAtTime(q.lv>3?(tNow*5%1<.5?760:1180):620+620*Math.sin(w*Math.PI),n,.03);z.g.gain.setTargetAtTime(nr&&!muted?.17*Math.pow(sirX,1.4):0,n,.08);if(z.p.pan&&nr)z.p.pan.setTargetAtTime(clamp((nr.d-me.d)*.18,-.8,.8),n,.1)}}
 /* охотник: догоняет, таранит сзади, прижимает сбоку или встаёт впереди и тормозит */
