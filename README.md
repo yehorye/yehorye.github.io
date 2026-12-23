@@ -5,7 +5,7 @@ A first-person driving game that runs in the browser.
 **Play:** https://yehorye.github.io (on a computer, needs internet)
 
 - **Modes:** Freeride, Racing, Chase
-- **Maps:** Kyiv, the Carpathians, Odesa
+- **City:** Kyiv, with three gas stations you can drive into: fuel, coffee, car wash. Freeride starts at one
 - **Cars:** YE5 R90 (625 hp), G9 RS (810 hp), EV7 Ultra (1200 hp)
 - **Time:** night, dawn, midday, sunset, or a full cycle
 
@@ -13,6 +13,8 @@ A first-person driving game that runs in the browser.
 |---|---|
 | W / S, A / D | throttle and brake, steering |
 | Space | handbrake |
+| X | at a station: fuel, coffee |
+| C | camera: cabin, behind, close behind |
 | Y | start or cancel a race |
 | P | start or cancel a chase |
 | T | horn |
